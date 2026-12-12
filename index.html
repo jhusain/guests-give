@@ -9,8 +9,9 @@
   <title>Guests Give · Website concept</title>
   <link rel="icon" type="image/svg+xml" href="./assets/mark.svg?v=2">
   <link rel="preload" href="./assets/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./style.css?v=6">
+  <link rel="stylesheet" href="./style.css?v=9">
   <script src="./preview.js?v=4" defer></script>
+  <script src="./campaign.js?v=3" defer></script>
 </head>
 <body class="preview-locked">
   <div class="concept-bar">
@@ -52,7 +53,7 @@
 
     <main id="main">
       <section id="campaign" class="hero" aria-labelledby="hero-title">
-        <a class="hero-photo" href="https://www.facebook.com/share/1M9VaWJaQT/" aria-label="Donate now to SPAD Madeira on Facebook">
+        <a class="hero-photo" href="https://spad.pt/doar/" aria-label="Donate directly on SPAD Madeira’s website">
           <img src="./assets/coast.webp?v=ecc05b00" alt="A scruffy puppy overlooking Madeira’s sunlit cliffs and the Atlantic" fetchpriority="high">
           <span class="button photo-donate">
             <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21C9 19 2 14 2 8a5.4 5.4 0 0 1 10-2 5.4 5.4 0 0 1 10 2c0 6-7 11-10 13Z"/></svg>
@@ -62,7 +63,16 @@
         <div class="hero-copy wrap">
           <p class="campaign-eyebrow eyebrow">Featured charity <span></span> SPAD Madeira</p>
           <h1 id="hero-title" data-preview-focus tabindex="-1">A little love<br>goes a <em>long way.</em></h1>
-          <p class="hero-description">Help SPAD care for Madeira’s dogs and cats while they wait for a home of their own.</p>
+          <p class="hero-description">Even a small gift helps SPAD feed and shelter stray dogs and cats in Madeira while they wait for a home.</p>
+          <div class="campaign-status" hidden>
+            <p class="eyebrow" id="appeal-label"></p>
+            <strong class="campaign-time">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <span id="time-left"></span>
+            </strong>
+            <span id="funded"></span>
+            <p id="gift-example"></p>
+          </div>
         </div>
       </section>
 
@@ -83,18 +93,15 @@
             <article class="impact-card">
               <p class="eyebrow">Raised since we began</p>
               <p class="metric">€10,000</p>
-              <p class="metric-context">Across five years of local campaigns</p>
+              <p class="metric-context">Across five years of local campaigns<br>Illustrative figures for this concept.</p>
             </article>
             <article class="impact-card">
-              <p class="eyebrow">Current SPAD campaign</p>
-              <p class="metric">€1,840</p>
-              <div class="goal-progress">
-                <progress value="1840" max="2500" aria-label="SPAD campaign fundraising progress">74%</progress>
-                <span>of €2,500 goal</span>
-              </div>
+              <p class="eyebrow">Give back to Madeira</p>
+              <p class="gift-copy">Choose any amount on SPAD’s donation page. In Portuguese, “Doar” means “Donate”.</p>
+              <a class="button" href="https://spad.pt/doar/">Give directly to SPAD ↗</a>
+              <a class="social-link" href="https://www.facebook.com/share/1M9VaWJaQT/">Need help? Contact SPAD on Facebook ↗</a>
             </article>
           </div>
-          <p class="section-note">Illustrative fundraising figures for this concept.</p>
         </div>
       </section>
 

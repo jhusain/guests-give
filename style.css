@@ -140,12 +140,7 @@ h2 { font-size: clamp(42px, 5vw, 69px); }
 .impact-card { padding: 21px 24px 23px; border: 1px solid #ccd7c7; border-radius: 16px; background: #f7f8ef; }
 .impact-card .eyebrow { margin-bottom: 7px; }
 .metric { margin: 0; font: 500 clamp(43px, 6vw, 70px)/1.07 var(--serif); letter-spacing: -.05em; }
-.metric-context, .goal-progress { margin: 9px 0 0; color: var(--muted); font-size: 13px; }
-.goal-progress { display: flex; align-items: center; flex-wrap: wrap; gap: 9px 12px; }
-.goal-progress progress { display: block; height: 7px; width: min(180px, 100%); border: 0; border-radius: 10px; color: #59715b; background: #dde6d8; appearance: none; }
-.goal-progress progress::-webkit-progress-bar { background: #dde6d8; border-radius: 10px; }
-.goal-progress progress::-webkit-progress-value { background: #59715b; border-radius: 10px; }
-.goal-progress progress::-moz-progress-bar { background: #59715b; border-radius: 10px; }
+.metric-context { margin: 9px 0 0; color: var(--muted); font-size: 13px; }
 .section-note { margin: 12px 0 0; color: var(--muted); font-size: 12px; }
 
 .network-section { display: grid; grid-template-columns: .56fr 1fr; align-items: center; gap: clamp(25px, 5vw, 76px); padding-block: 68px; }
@@ -241,6 +236,21 @@ em { font: italic 400 1em/1 Playfair, Georgia, serif; }
 #hero-title { font-size: 6.22vw; font-weight: 400; line-height: 1.04; outline: none; }
 #hero-title em { color: #ffda92; }
 .hero-description { margin: 2vw 0 0; max-width: 39ch; font-size: clamp(17px, 1.4vw, 27px); line-height: 1.5; text-wrap: pretty; }
+.campaign-status {
+  margin-top: clamp(18px, 1.8vw, 36px);
+  width: min(42vw, 24em);
+  font-size: clamp(15px, 1.2vw, 22px);
+}
+.campaign-time {
+  display: flex;
+  align-items: center;
+  gap: .4em;
+  color: #ffda92;
+  font-size: 1.6em;
+  line-height: 1.2;
+}
+.campaign-time[hidden] { display: none; }
+#funded { display: block; margin-top: 6px; font-weight: 700; }
 .photo-donate {
   position: absolute;
   z-index: 1;
@@ -274,11 +284,6 @@ em { font: italic 400 1em/1 Playfair, Georgia, serif; }
 .section-intro { margin: 0; }
 .impact-card { border: none; border-left: 1px solid #ffffff50; background: transparent; padding: 12px 0 12px 3vw; border-radius: 0; }
 .metric { font-weight: 400; font-size: clamp(40px, 4.6vw, 80px); }
-.impact-section .section-note { grid-column: 2; padding-left: 3vw; }
-.goal-progress progress { width: 100%; background: #ffffff42; }
-.goal-progress progress::-webkit-progress-bar { background: transparent; }
-.goal-progress progress::-webkit-progress-value { background: #ffce75; }
-.goal-progress progress::-moz-progress-bar { background: #ffce75; }
 .network-section, .charities-section { padding-block: clamp(56px, 7vw, 130px); }
 .network-map, .contact-card, .gate-card { border-radius: 6px; }
 .about-grid .contact-card { background: transparent; border: 0; border-left: 1px solid #ffffff50; border-radius: 0; padding-left: 5vw; }
@@ -299,7 +304,6 @@ em { font: italic 400 1em/1 Playfair, Georgia, serif; }
   .hero { padding-bottom: 110px; }
   .hero-photo img { object-position: 78% center; }
   .impact-section .wrap { grid-template-columns: 1fr; gap: 32px; }
-  .impact-section .section-note { grid-column: 1; }
   .network-section { grid-template-columns: 1fr 1.25fr; gap: 20px; }
 }
 @media (max-width: 800px) {
@@ -322,11 +326,12 @@ em { font: italic 400 1em/1 Playfair, Georgia, serif; }
   .campaign-eyebrow span { width: 24px; }
   #hero-title { font-size: min(12vw, 74px); }
   .hero-description { margin: 20px auto 0; width: 95%; font-size: 16px; text-wrap: balance; }
+  .campaign-status { width: min(95%, 24em); margin-inline: auto; }
+  .campaign-time { justify-content: center; }
   .photo-donate { bottom: 28px; min-height: 52px; }
   .impact-grid { grid-template-columns: 1fr; gap: 28px; }
   .impact-card { padding: 0 0 0 20px; }
   .metric { font-size: 52px; }
-  .impact-section .section-note { padding-left: 20px; }
   .preview-gate { background-position: 89% top; background-size: auto 52%; background-repeat: no-repeat; background-color: var(--forest); padding-top: 30vh; }
   .gate-card { padding: 24px; }
   .gate-mark { width: 44px; height: auto; margin-bottom: 10px; }
@@ -335,3 +340,15 @@ em { font: italic 400 1em/1 Playfair, Georgia, serif; }
   html { scroll-behavior: auto; }
   .photo-donate { transition: none; }
 }
+
+#appeal-label { color: white; margin-bottom: 6px; font-size: 10px; }
+#gift-example { margin: 8px 0 0; font-size: .94em; }
+.hero { padding-bottom: max(115px, 9vw); }
+@media (min-width: 721px) and (max-width: 1100px) {
+  .hero-photo img { object-position: 76% center; }
+  .hero-photo::after { background: linear-gradient(90deg, #032623eb, #032623a8 42%, transparent 64%); }
+}
+.gift-copy { margin: 10px 0 18px; font-size: 15px; }
+.impact-card .button { background: #ffd17a; color: var(--forest); font-size: 14px; }
+.impact-card .button:hover { background: #ffe3a9; }
+.social-link { display: block; width: fit-content; margin-top: 16px; font-size: 13px; text-underline-offset: 4px; }
