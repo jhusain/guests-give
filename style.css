@@ -62,7 +62,7 @@ button { cursor: pointer; }
   place-items: safe center start;
   overflow: auto;
   padding: 68px 6vw 24px;
-  background: linear-gradient(90deg, #082e2699, transparent), url("./assets/coast.webp") 76% center/cover;
+  background: linear-gradient(90deg, #082e2699, transparent), url("./assets/coast.webp?v=ecc05b00") 76% center/cover;
 }
 .gate-card {
   width: min(440px, 100%);
