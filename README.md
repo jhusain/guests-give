@@ -1,6 +1,6 @@
 # Guests Give
 
-A static website concept for a proposed Madeira holiday rental network. The five-year history, fundraising figures, map pins, and contact address are illustrative. The campaign image and donate button lead directly to [SPAD's official donation page](https://spad.pt/doar/). The puppy is an illustrative, generated image.
+A static website concept for a proposed Madeira holiday rental network. The five-year history, fundraising figures, map pins, and contact address are illustrative. The campaign image and donate button open the [campaign link on Facebook](https://www.facebook.com/share/1M9VaWJaQT/). The puppy is an illustrative, generated image.
 
 ## Preview and deployment
 
