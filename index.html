@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="A concept for a Madeira holiday rental network that invites guests to give directly to local charities.">
+  <meta name="theme-color" content="#f6f5ee">
+  <title>Guests Give · Website concept</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="preload" href="./assets/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./preview.js" defer></script>
+</head>
+<body class="preview-locked">
+  <div class="concept-bar">
+    <strong>Concept preview</strong><span aria-hidden="true">·</span>
+    <span>Guests Give is not an operating initiative. All figures and locations are illustrative.</span>
+  </div>
+
+  <section class="preview-gate" id="preview-gate" aria-labelledby="gate-title">
+    <div class="gate-card">
+      <img class="gate-mark" src="./assets/mark.svg" alt="" width="58" height="58">
+      <p class="eyebrow">Guests Give</p>
+      <h1 id="gate-title">A little look<br>at what’s possible.</h1>
+      <p>Enter the preview password to see the website concept.</p>
+      <form id="preview-form">
+        <label for="preview-password">Preview password</label>
+        <input id="preview-password" type="password" required autocomplete="off" aria-describedby="preview-error">
+        <p id="preview-error" class="form-error" role="status" hidden></p>
+        <button class="button button-green" type="submit">Open preview <span aria-hidden="true">↗</span></button>
+      </form>
+      <noscript><p>JavaScript is required to open this concept preview.</p></noscript>
+    </div>
+  </section>
+
+  <div class="site" id="site" inert>
+    <header class="site-header" id="top">
+      <div class="wrap site-header-inner">
+        <a class="brand" href="#top" aria-label="Guests Give home">
+          <img src="./assets/mark.svg" alt="" width="37" height="37"><span>Guests Give</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="#impact">Our impact</a>
+          <a href="#network">The network</a>
+          <a href="#about">About</a>
+        </nav>
+        <a class="header-cta" href="#campaign">Current campaign <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="campaign" class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow campaign-eyebrow"><span class="campaign-dot"></span> Current campaign <span class="separator" aria-hidden="true"></span> SPAD Madeira</p>
+          <h1 id="hero-title" tabindex="-1">A little love<br>goes a <em>long way.</em></h1>
+          <p class="hero-description">Help SPAD care for Madeira’s dogs and cats while they wait for a home of their own.</p>
+          <div class="hero-action">
+            <a class="button button-green" href="https://spad.pt/doar/">Donate now <span aria-hidden="true">↗</span></a>
+            <span>Donate directly on SPAD’s site</span>
+          </div>
+          <p class="hero-intro">Guests Give is a network of Airbnbs that invites visitors to support local charities during their stay in Madeira.</p>
+        </div>
+        <a class="hero-photo" href="https://spad.pt/doar/" aria-label="Donate to SPAD on its official website">
+          <img src="./assets/spad-puppy.webp" alt="A cream and caramel puppy perched on a stone wall in a green garden" width="1260" height="945" fetchpriority="high">
+          <span class="photo-caption"><span><small>Featured charity</small><strong>SPAD Madeira</strong></span><span class="photo-arrow" aria-hidden="true"></span></span>
+        </a>
+      </section>
+
+      <section class="impact-section" id="impact" aria-labelledby="impact-title">
+        <div class="wrap">
+          <div class="section-intro">
+            <p class="eyebrow">Our impact</p>
+            <h2 id="impact-title">Small gifts add up.</h2>
+            <p>Five years of guests supporting the island that welcomed them.</p>
+          </div>
+          <div class="impact-grid">
+            <article class="impact-card">
+              <p class="eyebrow">Raised since we began</p>
+              <p class="metric">€10,000</p>
+              <p class="metric-context">Across five years of local campaigns</p>
+            </article>
+            <article class="impact-card">
+              <p class="eyebrow">Current SPAD campaign</p>
+              <p class="metric">€1,840</p>
+              <div class="goal-progress">
+                <progress value="1840" max="2500" aria-label="SPAD campaign fundraising progress">74%</progress>
+                <span>of €2,500 goal</span>
+              </div>
+            </article>
+          </div>
+          <p class="section-note">Illustrative fundraising figures for this concept.</p>
+        </div>
+      </section>
+
+      <section class="wrap network-section" id="network" aria-labelledby="network-title">
+        <div class="network-copy">
+          <p class="eyebrow">The network</p>
+          <h2 id="network-title">From coast<br>to coast.</h2>
+          <p>What started with a few hosts in Funchal has grown into a network of 15 holiday rentals. At each one, a QR code introduces guests to the current campaign.</p>
+          <p class="map-key"><span aria-hidden="true"></span> Example participating stay</p>
+        </div>
+        <figure class="network-map">
+          <img src="./assets/madeira-map.svg" width="720" height="372" loading="lazy"
+            alt="Map of Madeira with fifteen illustrative rental pins across the island, clustered around Funchal on the south coast">
+          <figcaption>Illustrative locations only. Pins do not identify real properties.</figcaption>
+        </figure>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="wrap about-grid">
+          <div>
+            <p class="eyebrow">About Guests Give</p>
+            <h2 id="about-title">A good guest<br>leaves a little good.</h2>
+            <p>Five years ago, a few Madeira hosts wanted to give visitors an easy way to thank the island for their stay. Guests Give brings hosts together around a rotating campaign so guests can discover a local charity and give directly.</p>
+          </div>
+          <div class="contact-card" id="contact">
+            <h3>Get in touch</h3>
+            <p>Host a holiday rental in Madeira or know a local cause we should feature?</p>
+            <p class="sample-email">hello@guestsgive.example</p>
+            <p class="section-note">Example contact address</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <a class="brand" href="#top" aria-label="Guests Give home"><img src="./assets/mark.svg" alt="" width="34" height="34"><span>Guests Give</span></a>
+        <p>Madeira, Portugal<br>Independent website concept. No affiliation or endorsement implied.</p>
+        <button id="lock-preview" class="footer-lock" type="button">Lock preview</button>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
