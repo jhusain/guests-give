@@ -12,7 +12,7 @@ function showPreview({ moveFocus = false } = {}) {
   site.inert = false;
   document.body.classList.remove("preview-locked");
   gate.hidden = true;
-  if (moveFocus) document.querySelector("#hero-title").focus();
+  if (moveFocus) document.querySelector("[data-preview-focus]").focus();
 }
 
 form.addEventListener("submit", (event) => {
@@ -44,3 +44,16 @@ lockButton.addEventListener("click", () => {
 try {
   if (sessionStorage.getItem(sessionKey) === "open") showPreview();
 } catch { /* The password form still works when storage is disabled. */ }
+
+const applicationForm = document.querySelector("#campaign-application");
+if (applicationForm) {
+  const applicationStatus = document.querySelector("#application-status");
+  applicationForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    applicationStatus.textContent = "Preview complete. This was a practice application.";
+  });
+  applicationForm.addEventListener("input", () => {
+    applicationStatus.textContent = "";
+  });
+  applicationForm.querySelector('button[type="submit"]').disabled = false;
+}

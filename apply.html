@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#f6f5ee">
+  <title>Campaign application · Guests Give</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./style.css?v=2">
+  <script src="./preview.js?v=2" defer></script>
+</head>
+<body class="preview-locked">
+  <div class="concept-bar">
+    <strong>Concept preview</strong><span aria-hidden="true">·</span>
+    <span>Use sample details to try the application.</span>
+  </div>
+
+  <section class="preview-gate" id="preview-gate" aria-labelledby="gate-title">
+    <div class="gate-card">
+      <img class="gate-mark" src="./assets/mark.svg" alt="" width="58" height="58">
+      <p class="eyebrow">Guests Give</p>
+      <h1 id="gate-title">A little look<br>at what’s possible.</h1>
+      <p>Enter the preview password to see the website concept.</p>
+      <form id="preview-form">
+        <label for="preview-password">Preview password</label>
+        <input id="preview-password" type="password" required autocomplete="off" aria-describedby="preview-error">
+        <p id="preview-error" class="form-error" role="status" hidden></p>
+        <button class="button button-green" type="submit">Open preview</button>
+      </form>
+      <noscript><p>JavaScript is required to open this concept preview.</p></noscript>
+    </div>
+  </section>
+
+  <div class="site" id="site" inert>
+    <header class="site-header">
+      <div class="wrap site-header-inner">
+        <a class="brand" href="./" aria-label="Guests Give home">
+          <img src="./assets/mark.svg" alt="" width="37" height="37"><span>Guests Give</span>
+        </a>
+        <a class="header-cta" href="./#charities">Back to charities</a>
+      </div>
+    </header>
+
+    <main class="application-page wrap" id="main">
+      <h1 id="application-title" data-preview-focus tabindex="-1">Apply to feature your campaign.</h1>
+      <p class="application-intro">Tell us who to contact and what your charity is raising money for.</p>
+
+      <form id="campaign-application" class="application-form contact-card" method="post" autocomplete="off">
+        <fieldset>
+          <legend>Your charity</legend>
+          <div class="application-fields">
+            <label>Charity name
+              <input name="charity_name" required>
+            </label>
+            <label>Charity website
+              <input name="charity_website" type="url" placeholder="https://" required>
+            </label>
+            <label>Contact name
+              <input name="contact_name" required>
+            </label>
+            <label>Contact email
+              <input name="contact_email" type="email" required>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your campaign</legend>
+          <div class="application-fields">
+            <label>Campaign name
+              <input name="campaign_name" required>
+            </label>
+            <label>Donation link (optional)
+              <input name="donation_url" type="url" placeholder="https://">
+            </label>
+            <label class="application-summary">What will donations fund?
+              <textarea name="campaign_summary" rows="4" required></textarea>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="application-actions">
+          <button class="button button-green" type="submit" disabled>Preview application</button>
+          <p id="application-status" role="status"></p>
+        </div>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <a class="brand" href="./" aria-label="Guests Give home"><img src="./assets/mark.svg" alt="" width="34" height="34"><span>Guests Give</span></a>
+        <p>Madeira, Portugal<br>Independent website concept. No affiliation or endorsement implied.</p>
+        <button id="lock-preview" class="footer-lock" type="button">Lock preview</button>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
