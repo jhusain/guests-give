@@ -18,7 +18,7 @@ function showPreview({ moveFocus = false } = {}) {
   site.inert = false;
   document.body.classList.remove("preview-locked");
   gate.hidden = true;
-  if (moveFocus) document.querySelector("[data-preview-focus]").focus();
+  if (moveFocus) document.querySelector("[data-preview-focus]").focus({ preventScroll: true });
 }
 
 form.addEventListener("submit", (event) => {

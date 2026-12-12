@@ -11,4 +11,4 @@ The browser-side preview password is `madeira-preview`. This gate prevents casua
 ## Assets
 
 - Madeira coastline adapted from [Natural Earth 1:10m land](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/), public domain. The coastline is generalized and the pins are simulated, with no connection to real rental properties.
-- DM Sans and Fraunces are distributed under the SIL Open Font License. License texts are in `assets/`.
+- DM Sans, Fraunces and Playfair Display are distributed under the SIL Open Font License. License texts are in `assets/`.
