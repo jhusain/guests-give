@@ -216,7 +216,7 @@ em { font: italic 400 1em/1 Playfair, Georgia, serif; }
   width: 100%;
   height: 100%;
 }
-.hero-photo img { object-fit: cover; object-position: 66% 32%; }
+.hero-photo img { object-fit: cover; object-position: center 47%; }
 .hero-photo::after {
   content: "";
   background: linear-gradient(90deg, #052c27a1, #06292060 38%, transparent 65%),
@@ -302,7 +302,6 @@ em { font: italic 400 1em/1 Playfair, Georgia, serif; }
   .hero-description { width: 43vw; }
   .hero-photo::after { background: linear-gradient(90deg, #032623d9, #03262380 42%, transparent 64%); }
   .hero { padding-bottom: 110px; }
-  .hero-photo img { object-position: 78% center; }
   .impact-section .wrap { grid-template-columns: 1fr; gap: 32px; }
   .network-section { grid-template-columns: 1fr 1.25fr; gap: 20px; }
 }
@@ -320,8 +319,8 @@ em { font: italic 400 1em/1 Playfair, Georgia, serif; }
 }
 @media (max-width: 720px) {
   .hero { padding: clamp(224px, 67vw, 360px) 0 106px; text-align: center; }
-  .hero-photo img { height: clamp(300px, 85vw, 460px); object-position: 92% top; }
-  .hero-photo::after { height: clamp(300px, 85vw, 460px); background: linear-gradient(transparent 44%, #092d27 99%); }
+  .hero-photo img { height: clamp(300px, 85vw, 460px); object-position: center 54%; }
+  .hero-photo::after { height: clamp(300px, 85vw, 460px); background: linear-gradient(transparent 53%, #092d27 99%); }
   .campaign-eyebrow { justify-content: center; font-size: 10px; gap: 10px; margin-bottom: 13px; }
   .campaign-eyebrow span { width: 24px; }
   #hero-title { font-size: min(12vw, 74px); }
@@ -343,9 +342,11 @@ em { font: italic 400 1em/1 Playfair, Georgia, serif; }
 
 #appeal-label { color: white; margin-bottom: 6px; font-size: 10px; }
 #gift-example { margin: 8px 0 0; font-size: .94em; }
+@media (min-width: 721px) {
+  .hero-photo img { left: auto; width: 68%; mask-image: linear-gradient(to right, transparent, black 44%); }
+}
 .hero { padding-bottom: max(115px, 9vw); }
 @media (min-width: 721px) and (max-width: 1100px) {
-  .hero-photo img { object-position: 76% center; }
   .hero-photo::after { background: linear-gradient(90deg, #032623eb, #032623a8 42%, transparent 64%); }
 }
 .gift-copy { margin: 10px 0 18px; font-size: 15px; }
